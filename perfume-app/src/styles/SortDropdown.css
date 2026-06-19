@@ -1,0 +1,23 @@
+.sort-dropdown{
+
+    width:220px;
+    height:52px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    padding:0 15px;
+
+    backdrop-filter:blur(15px);
+
+    cursor:pointer;
+}
+
+.sort-dropdown option{
+    background:#0d1733;
+}

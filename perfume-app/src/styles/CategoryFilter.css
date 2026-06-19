@@ -1,0 +1,24 @@
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:40px 0;
+}
+
+.categories button{
+    padding:12px 22px;
+    border:none;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+    color:white;
+    border:1px solid rgba(255,255,255,.15);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.categories button:hover,
+.categories .active{
+    background:#D4AF37;
+    color:#111;
+}
